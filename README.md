@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @felixmorara
+- Hi, I’m @felixmorara
 - Interested in applications to law & business
 <!---
 felixmorara/felixmorara is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
